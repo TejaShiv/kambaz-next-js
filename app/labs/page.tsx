@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const SERVER = "https://webdev-server-xtb7.onrender.com";
+const SERVER = "https://webdev-server-ch6-gwnk.onrender.com";
 
 export default function Labs() {
   return (
@@ -13,6 +13,7 @@ export default function Labs() {
         <li><Link href="/labs/lab3" id="wd-lab3-index-link">Lab 3: JavaScript Fundamentals</Link></li>
         <li><Link href="/labs/lab4" id="wd-lab4-link">Lab 4: Client State</Link></li>
         <li><Link href="/labs/lab5" id="wd-lab5-link">Lab 5: RESTful Web APIs</Link></li>
+        <li><Link href="/labs/lab6" id="wd-lab6-link">Lab 6: MongoDB</Link></li>
         <li><Link href="/" id="wd-kambaz-index-link">Kambaz</Link></li>
       </ul>
 
